@@ -24,13 +24,12 @@ public class Member {
         return monthlyFee;
     }
 
-    // Renewal without Coupon
+ 
     double renewalAmount(int months) {
 
         return months * monthlyCharge();
     }
 
-    // Renewal with Coupon
     double renewalAmount(int months, String couponCode) {
 
         double amount = months * monthlyCharge();
